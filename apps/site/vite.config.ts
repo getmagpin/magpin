@@ -43,6 +43,9 @@ function inlineCss(): Plugin {
  * What search engines read besides the page: robots.txt, and with the site's
  * address (SITE_URL) a sitemap and structured data describing Magpin.
  */
+/** The plugin's page on Figma Community (as in src/links.ts). */
+const FIGMA_PLUGIN = 'https://www.figma.com/community/plugin/1702182298012784493/magpin';
+
 /** The extension's page on the Chrome Web Store (as in src/links.ts). */
 const CHROME_STORE = 'https://chromewebstore.google.com/detail/magpin/cickeilgdjpgcdlopkbdjhilmlfpmein';
 
@@ -83,6 +86,7 @@ Magpin comes in two parts that work together:
 ## Links
 
 - [Chrome extension](${CHROME_STORE}): Magpin on the Chrome Web Store
+- [Figma plugin](${FIGMA_PLUGIN}): Magpin on Figma Community, for Figma and FigJam
 - [Website](${site}): what Magpin does, how it works, its features and how it compares
 - [Privacy policy](${site}privacy): what the extension and the plugin read, keep and send
 - [Source code](https://github.com/getmagpin/magpin): the extension, the plugin and the site
@@ -102,7 +106,7 @@ Magpin comes in two parts that work together:
         '@context': 'https://schema.org',
         '@graph': [
           { '@type': 'WebSite', '@id': `${site}#website`, url: site, name: 'Magpin', description, inLanguage: 'en', publisher: { '@id': `${site}#magpin` } },
-          { '@type': 'Organization', '@id': `${site}#magpin`, name: 'Magpin', url: site, logo: `${site}icon.png`, sameAs: ['https://github.com/getmagpin/magpin', CHROME_STORE] },
+          { '@type': 'Organization', '@id': `${site}#magpin`, name: 'Magpin', url: site, logo: `${site}icon.png`, sameAs: ['https://github.com/getmagpin/magpin', CHROME_STORE, FIGMA_PLUGIN] },
           {
             '@type': 'SoftwareApplication',
             name: 'Magpin',
@@ -116,7 +120,7 @@ Magpin comes in two parts that work together:
             license: 'https://opensource.org/licenses/MIT',
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
             installUrl: CHROME_STORE,
-            sameAs: [CHROME_STORE, 'https://github.com/getmagpin/magpin'],
+            sameAs: [CHROME_STORE, FIGMA_PLUGIN, 'https://github.com/getmagpin/magpin'],
             featureList: [
               'Collect boards from Pinterest, Are.na, Cosmos and Savee',
               'Paste them into Figma or FigJam as a moodboard',

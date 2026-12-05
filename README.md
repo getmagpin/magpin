@@ -14,7 +14,7 @@
   &nbsp;·&nbsp;
   <a href="https://chromewebstore.google.com/detail/magpin/cickeilgdjpgcdlopkbdjhilmlfpmein"><b>Chrome extension</b></a>
   &nbsp;·&nbsp;
-  <a href="#get-magpin"><b>Figma plugin</b></a>
+  <a href="https://www.figma.com/community/plugin/1702182298012784493/magpin"><b>Figma plugin</b></a>
   &nbsp;·&nbsp;
   <a href="https://magpin.pages.dev/privacy"><b>Privacy</b></a>
 </p>
@@ -84,10 +84,10 @@ Magpin comes in two parts that work together: the Chrome extension collects, the
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/magpin/cickeilgdjpgcdlopkbdjhilmlfpmein"><img alt="Add to Chrome, free" src="https://img.shields.io/badge/Add_to_Chrome-free-000000?style=for-the-badge&logo=googlechrome&logoColor=ffffff"></a>
   &nbsp;
-  <img alt="Figma Community: coming soon" src="https://img.shields.io/badge/Figma_Community-coming_soon-000000?style=for-the-badge&logo=figma&logoColor=ffffff">
+  <a href="https://www.figma.com/community/plugin/1702182298012784493/magpin"><img alt="Get the Figma plugin, free" src="https://img.shields.io/badge/Get_the_Figma_plugin-free-000000?style=for-the-badge&logo=figma&logoColor=ffffff"></a>
 </p>
 
-The Figma plugin is in review at Figma. Until it's out, you can build it from source in a couple of minutes, below.
+Both are free, with every feature. Prefer to build them yourself? It takes a couple of minutes, below.
 
 ## Build from source
 
