@@ -152,10 +152,11 @@ export function FigmaButton({ label = 'Get the Figma plugin' }: { label?: string
  * "Find us on Product Hunt", drawn here in black and white: Product Hunt's own badge
  * would load from their server, and the site loads nothing from elsewhere.
  */
-export function ProductHuntBadge() {
+export function ProductHuntBadge({ small = false }: { small?: boolean }) {
+  const mark = small ? 22 : 26;
   return (
-    <a class="phbadge" href={PRODUCT_HUNT_URL} target="_blank" rel="noreferrer">
-      <svg class="phbadge__mark" viewBox="0 0 31 31" width="26" height="26" aria-hidden="true">
+    <a class={small ? 'phbadge phbadge--small' : 'phbadge'} href={PRODUCT_HUNT_URL} target="_blank" rel="noreferrer">
+      <svg class="phbadge__mark" viewBox="0 0 31 31" width={mark} height={mark} aria-hidden="true">
         <circle cx="15.5" cy="15.5" r="15.5" fill="currentColor" />
         <path
           fill="#fff"

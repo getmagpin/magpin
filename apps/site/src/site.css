@@ -488,6 +488,16 @@ img {
 .phbadge:active {
   transform: scale(0.97);
 }
+/* The footer's copy: smaller, at the end of the links. */
+.phbadge--small {
+  gap: 8px;
+  padding: 5px 12px 5px 5px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.phbadge--small .phbadge__small {
+  font-size: 8px;
+}
 
 /* "Works with" over the sources' ticker. */
 .hero__works {
@@ -2339,9 +2349,11 @@ main > .section {
 }
 .footer__links {
   display: flex;
-  gap: 22px;
+  flex-wrap: wrap;
+  gap: 8px 22px;
   margin-left: auto;
   color: var(--mp-fg);
+  white-space: nowrap;
 }
 @media (max-width: 560px) {
   .footer__links {

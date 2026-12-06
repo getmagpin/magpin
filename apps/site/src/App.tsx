@@ -5,8 +5,8 @@ import { BoardsDemo, LayoutDemo, PaletteDemo, PrivateDemo, SortDemo } from './de
 import { FlowDemo } from './demos/FlowDemo';
 import { Hero } from './Hero';
 import { LineBird } from './LineBird';
-import { CHROME_STORE_URL, FIGMA_PLUGIN_URL, PRODUCT_HUNT_URL } from './links';
-import { ChromeButton, FigmaButton, Reveal, Then } from './parts';
+import { CHROME_STORE_URL, FIGMA_PLUGIN_URL } from './links';
+import { ChromeButton, FigmaButton, ProductHuntBadge, Reveal, Then } from './parts';
 
 export function App() {
   // The hero has its own buttons (and the toolbar arrow): the nav's stays hidden,
@@ -293,10 +293,8 @@ function Footer({ drops, pileAt }: { drops: number; pileAt: (clientX: number) =>
           <a href={FIGMA_PLUGIN_URL} target="_blank" rel="noreferrer">
             Figma Community
           </a>
-          <a href={PRODUCT_HUNT_URL} target="_blank" rel="noreferrer">
-            Product Hunt
-          </a>
         </span>
+        <ProductHuntBadge small />
       </div>
     </footer>
   );
