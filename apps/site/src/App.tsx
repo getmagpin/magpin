@@ -5,7 +5,7 @@ import { BoardsDemo, LayoutDemo, PaletteDemo, PrivateDemo, SortDemo } from './de
 import { FlowDemo } from './demos/FlowDemo';
 import { Hero } from './Hero';
 import { LineBird } from './LineBird';
-import { CHROME_STORE_URL, FIGMA_PLUGIN_URL } from './links';
+import { CHROME_STORE_URL, FIGMA_PLUGIN_URL, PRODUCT_HUNT_URL } from './links';
 import { ChromeButton, FigmaButton, Reveal, Then } from './parts';
 
 export function App() {
@@ -292,6 +292,9 @@ function Footer({ drops, pileAt }: { drops: number; pileAt: (clientX: number) =>
           </a>
           <a href={FIGMA_PLUGIN_URL} target="_blank" rel="noreferrer">
             Figma Community
+          </a>
+          <a href={PRODUCT_HUNT_URL} target="_blank" rel="noreferrer">
+            Product Hunt
           </a>
         </span>
       </div>

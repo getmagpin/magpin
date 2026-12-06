@@ -28,6 +28,10 @@
   <a href="https://github.com/getmagpin/magpin/actions/workflows/checks.yml"><img alt="Checks" src="https://img.shields.io/github/actions/workflow/status/getmagpin/magpin/checks.yml?branch=main&style=flat-square&label=checks&color=000000"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.producthunt.com/products/magpin"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1344563&theme=neutral" alt="Magpin on Product Hunt" width="250" height="54"></a>
+</p>
+
 <br>
 
 <p align="center">

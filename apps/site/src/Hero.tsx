@@ -9,7 +9,7 @@
 import { type Eyes, Magpie, type Pose, SourceIcon, TWIG_PATHS, dipKeyframes, hopKeyframes, play, poseTransform, prefersReducedMotion } from '@magpin/ui';
 import type { JSX } from 'preact';
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { ChromeButton, FigmaButton, SOURCES, Then } from './parts';
+import { ChromeButton, FigmaButton, ProductHuntBadge, SOURCES, Then } from './parts';
 import { PeelSticker, type Spot } from './Sticker';
 
 const BOX = { w: 221, h: 312 };
@@ -209,6 +209,9 @@ export function Hero({ onHero }: { onHero: (inHero: boolean) => void }) {
             </p>
             <FigmaButton />
           </div>
+        </div>
+        <div class="hero__ph hero__in" style={{ '--d': '540ms' } as JSX.CSSProperties}>
+          <ProductHuntBadge />
         </div>
       </div>
       {/* Lower down, on its own: where it works. */}

@@ -6,7 +6,7 @@
 import { MagpieHead, SourceIcon, prefersReducedMotion } from '@magpin/ui';
 import type { ComponentChildren, JSX, RefObject } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { CHROME_STORE_URL, FIGMA_PLUGIN_URL } from './links';
+import { CHROME_STORE_URL, FIGMA_PLUGIN_URL, PRODUCT_HUNT_URL } from './links';
 import { type Picture, paint } from './photos';
 
 export function Photo({ p, class: extra, style }: { p: Picture; class?: string; style?: JSX.CSSProperties }) {
@@ -144,6 +144,28 @@ export function FigmaButton({ label = 'Get the Figma plugin' }: { label?: string
       <Peek />
       <img src="./figma.svg" alt="" width="10" height="15" />
       {label}
+    </a>
+  );
+}
+
+/**
+ * "Find us on Product Hunt", drawn here in black and white: Product Hunt's own badge
+ * would load from their server, and the site loads nothing from elsewhere.
+ */
+export function ProductHuntBadge() {
+  return (
+    <a class="phbadge" href={PRODUCT_HUNT_URL} target="_blank" rel="noreferrer">
+      <svg class="phbadge__mark" viewBox="0 0 31 31" width="26" height="26" aria-hidden="true">
+        <circle cx="15.5" cy="15.5" r="15.5" fill="currentColor" />
+        <path
+          fill="#fff"
+          d="M17.43 15.96h-4.34v-4.65h4.34a2.31 2.31 0 0 1 2.3 2.32 2.31 2.31 0 0 1-2.3 2.33m0-7.75h-7.4v15.5h3.06v-4.65h4.34a5.38 5.38 0 0 0 5.36-5.43 5.38 5.38 0 0 0-5.36-5.42"
+        />
+      </svg>
+      <span class="phbadge__text">
+        <span class="phbadge__small">Find us on</span>
+        Product Hunt
+      </span>
     </a>
   );
 }

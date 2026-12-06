@@ -442,6 +442,53 @@ img {
   margin-top: 12px;
   color: var(--mp-fg);
 }
+/* Product Hunt, under the two steps: a quiet badge, in the page's own black and white. */
+.hero__ph {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(16px, 2.6vh, 26px);
+}
+.phbadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 16px 7px 8px;
+  border: 1px solid var(--mp-line);
+  border-radius: 12px;
+  background: var(--mp-bg);
+  color: var(--mp-fg);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition:
+    border-color 160ms ease,
+    transform 160ms var(--mp-ease-out);
+}
+.phbadge__mark {
+  flex: none;
+}
+.phbadge__text {
+  display: flex;
+  flex-direction: column;
+}
+.phbadge__small {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mp-muted);
+}
+@media (hover: hover) {
+  .phbadge:hover {
+    border-color: var(--mp-fg);
+  }
+}
+.phbadge:active {
+  transform: scale(0.97);
+}
+
 /* "Works with" over the sources' ticker. */
 .hero__works {
   display: flex;
